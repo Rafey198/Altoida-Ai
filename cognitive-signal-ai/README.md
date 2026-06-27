@@ -24,6 +24,23 @@ logically-consistent dataset** so the demo runs immediately with no private
 medical data, while the architecture mirrors what a real research pipeline
 would look like.
 
+## 🎨 Modern Dashboard UI
+
+The app ships with a polished, **AI-research-dashboard** look & feel — built
+entirely with deployment-safe tools (CSS + Plotly, no heavy frontend packages):
+
+- Animated **gradient hero** sections and gradient section titles
+- **Glassmorphism** metric cards with soft shadows and hover motion
+- A custom **indigo/violet/cyan** professional palette and themed sidebar
+- **3D interactive risk-cluster** scatter (Plotly) over the multimodal space
+- **Radar / spider** modality profile, **confidence gauge**, and an
+  **animated model-performance race**
+- Smooth **progress indicators** during model training
+- Styled **disclaimer / highlight boxes** and a visual pipeline diagram
+
+All visuals live in `src/ui.py` and degrade gracefully; the optional
+`streamlit-lottie` integration is imported defensively and is **not required**.
+
 ## 🚀 Features
 
 - **10-page Streamlit app**: Home, Dataset, Feature Engineering, Model Training,
@@ -178,7 +195,10 @@ cognitive-signal-ai/
 ├── .gitignore
 ├── data/
 │   └── sample_multimodal_cognitive_data.csv
+├── .streamlit/
+│   └── config.toml            # modern light theme
 ├── src/
+│   ├── ui.py                  # CSS theme, cards, hero, Plotly 3D/radar/gauge
 │   ├── data_generator.py      # synthetic dataset
 │   ├── preprocessing.py       # loading + ColumnTransformer
 │   ├── feature_engineering.py # modalities + composite features

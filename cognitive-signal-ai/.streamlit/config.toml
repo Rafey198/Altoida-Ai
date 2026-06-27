@@ -1,0 +1,18 @@
+# Streamlit theme for CognitiveSignal AI.
+# A clean, modern light theme tuned for an AI/healthcare research dashboard.
+# Custom gradients / glassmorphism are layered on top via injected CSS (src/ui.py).
+
+[theme]
+base = "light"
+primaryColor = "#6366F1"            # indigo accent
+backgroundColor = "#F7F8FC"         # soft off-white page background
+secondaryBackgroundColor = "#FFFFFF" # cards / sidebar surface
+textColor = "#1E293B"               # slate-800 for readable body text
+font = "sans serif"
+
+[server]
+# Keep the deployed app lean and headless-friendly.
+headless = true
+
+[browser]
+gatherUsageStats = false
