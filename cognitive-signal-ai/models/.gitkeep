@@ -1,0 +1,2 @@
+# Keep this directory in version control.
+# Trained model artifacts (*.joblib) are generated at runtime and ignored by git.
